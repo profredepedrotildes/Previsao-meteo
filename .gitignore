@@ -1,0 +1,25 @@
+# =====================================================
+#  .gitignore — previsao-meteo (HTML / vanilla JS)
+# =====================================================
+ 
+# --- Segredos / chaves de API (se alguma vez usares) ---
+.env
+.env.*
+config.local.js
+ 
+# --- Saídas / exports ---
+*.csv
+*.png
+*.pdf
+ 
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+ 
+# --- Editores / IDE ---
+.vscode/
+.idea/
+*.swp
+*~
+ 
